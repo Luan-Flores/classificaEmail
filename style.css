@@ -1,0 +1,133 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: "Poppins", sans-serif;
+}
+
+body {
+	background: url("assets/galaxia.jpg") repeat;
+	background-size: auto;
+	color: white;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	min-height: 100vh;
+	padding: 15px; /* evita colar nas bordas em telas pequenas */
+}
+
+.main {
+	display: flex;
+	flex-direction: column;
+	width: 37vw;
+	max-width: 700px; /* trava em desktops grandes */
+	min-width: 280px; /* evita encolher demais */
+}
+
+.container {
+	background: #333;
+	border-radius: 12px 12px 0 0;
+	width: 100%;
+	padding: 20px;
+	text-align: center;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+}
+
+.container h1 {
+	font-size: 20px;
+	margin-bottom: 20px;
+}
+
+.textarea-box {
+	background: #444;
+	border-radius: 8px;
+	padding: 10px;
+	margin-bottom: 20px;
+}
+
+textarea {
+	width: 100%;
+	height: 200px;
+	border: none;
+	outline: none;
+	resize: none;
+	background: transparent;
+	color: #ccc;
+	font-size: 14px;
+}
+
+.lights {
+	display: flex;
+	justify-content: center;
+	gap: 15px;
+	margin: 20px 0;
+}
+
+.light {
+	width: 20px;
+	height: 20px;
+	border-radius: 50%;
+}
+.red {
+	background: red;
+}
+.yellow {
+	background: orange;
+}
+.green {
+	background: green;
+}
+
+.footer {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background: #555;
+	padding: 20px;
+	width: 100%;
+	border-radius: 0 0 12px 12px;
+	gap: 10px;
+}
+
+.btn {
+	background: #222;
+	color: white;
+	padding: 10px 20px;
+	border: none;
+	border-radius: 8px;
+	font-size: 14px;
+	cursor: pointer;
+	box-shadow: 0 4px 0 #111;
+	transition: transform 0.2s;
+	flex: 1; /* faz os botões se adaptarem */
+	min-width: 90px;
+}
+
+.btn:hover {
+	transform: scale(1.05);
+}
+
+.btn-red {
+	background: #d62828;
+	box-shadow: 0 6px 0 #991b1b;
+}
+.btn-red:hover {
+	background: #e63946;
+}
+
+/* 🔹 Responsividade */
+@media (max-width: 768px) {
+	.main {
+		width: 90vw;
+	}
+
+	.footer {
+		flex-direction: column; /* botões em coluna */
+	}
+
+	.btn {
+		width: 100%;
+	}
+}
