@@ -4,6 +4,7 @@
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<title>Classificação de Email</title>
+		<link rel="shortcut icon" href="assets/aliens.png" type="image/x-icon" />
 		<link rel="stylesheet" href="style.css" />
 	</head>
 	<body>
@@ -11,8 +12,78 @@
 			<div class="container">
 				<h1>👽 Classificação de email</h1>
 
-				<div class="textarea-box">
-					<textarea placeholder="Texto do email..."></textarea>
+				<div class="middle">
+					<textarea id="mid" placeholder="Texto do email..."></textarea>
+				</div>
+
+				<div class="lights">
+					<div class="light red"></div>
+					<div class="light yellow"></div>
+					<div class="light green"></div>
+				</div>
+			</div>
+			<div class="footer">
+				<button class="btn">Anexar .pdf .txt</button>
+				<button class="btn btn-red">Processar</button>
+				<button class="btn">Limpar</button>
+			</div>
+
+			<div class="container second">
+				<h1>Histórico de emails</h1>
+
+				<div class="middle history">
+					<!-- Card 1: Exemplo de email mais antigo -->
+					<div class="email-card">
+						<div class="card-content">
+							Assunto: Lançamento do novo protótipo Zeta...
+						</div>
+						<div class="card-actions">
+							<i class="fas fa-eye action-icon" title="Ver Email"></i>
+							<i class="fas fa-trash-alt action-icon delete" title="Apagar"></i>
+						</div>
+					</div>
+
+					<!-- Card 2: Exemplo de email intermediário -->
+					<div class="email-card">
+						<div class="card-content">
+							Re: [URGENTE] Falha no sistema de propulsão...
+						</div>
+						<div class="card-actions">
+							<i class="fas fa-eye action-icon" title="Ver Email"></i>
+							<i class="fas fa-trash-alt action-icon delete" title="Apagar"></i>
+						</div>
+					</div>
+
+					<!-- Card 3: Exemplo de email mais recente -->
+					<div class="email-card">
+						<div class="card-content">
+							Novo orçamento para a missão Alfa-3...
+						</div>
+						<div class="card-actions">
+							<i class="fas fa-eye action-icon" title="Ver Email"></i>
+							<i class="fas fa-trash-alt action-icon delete" title="Apagar"></i>
+						</div>
+					</div>
+
+					<!-- Adicione mais cards aqui... -->
+					<div class="email-card">
+						<div class="card-content">
+							Confirmação de Agendamento: Reunião com o Comandante...
+						</div>
+						<div class="card-actions">
+							<i class="fas fa-eye action-icon" title="Ver Email"></i>
+							<i class="fas fa-trash-alt action-icon delete" title="Apagar"></i>
+						</div>
+					</div>
+					<div class="email-card">
+						<div class="card-content">
+							Relatório Semanal de Andamento da Pesquisa de Campo...
+						</div>
+						<div class="card-actions">
+							<i class="fas fa-eye action-icon" title="Ver Email"></i>
+							<i class="fas fa-trash-alt action-icon delete" title="Apagar"></i>
+						</div>
+					</div>
 				</div>
 
 				<div class="lights">

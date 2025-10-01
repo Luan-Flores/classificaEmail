@@ -1,5 +1,5 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
-
+@import url("https://fonts.googleapis.com/css2?family=VT323&display=swap");
 * {
 	margin: 0;
 	padding: 0;
@@ -9,21 +9,21 @@
 
 body {
 	background: url("assets/galaxia.jpg") repeat;
-	background-size: auto;
 	color: white;
 	display: flex;
+	background-size: 90%;
 	justify-content: center;
 	align-items: center;
 	min-height: 100vh;
-	padding: 15px; /* evita colar nas bordas em telas pequenas */
+	padding: 15px;
 }
 
 .main {
 	display: flex;
 	flex-direction: column;
 	width: 37vw;
-	max-width: 700px; /* trava em desktops grandes */
-	min-width: 280px; /* evita encolher demais */
+	max-width: 700px;
+	min-width: 280px;
 }
 
 .container {
@@ -32,30 +32,13 @@ body {
 	width: 100%;
 	padding: 20px;
 	text-align: center;
+	margin-top: 60px;
 	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
 }
 
 .container h1 {
 	font-size: 20px;
 	margin-bottom: 20px;
-}
-
-.textarea-box {
-	background: #444;
-	border-radius: 8px;
-	padding: 10px;
-	margin-bottom: 20px;
-}
-
-textarea {
-	width: 100%;
-	height: 200px;
-	border: none;
-	outline: none;
-	resize: none;
-	background: transparent;
-	color: #ccc;
-	font-size: 14px;
 }
 
 .lights {
@@ -116,15 +99,115 @@ textarea {
 .btn-red:hover {
 	background: #e63946;
 }
+.middle {
+	/* From https://css.glass        efeito pra simular o terminal antigo*/
+	background: rgb(1 75 0 / 59%);
+	border-radius: 16px;
+	box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+	backdrop-filter: blur(20px);
+	-webkit-backdrop-filter: blur(20px);
+	padding: 6px;
+	border: 1px solid rgba(1, 107, 0, 0.39);
 
-/* 🔹 Responsividade */
+	& #mid {
+		text-shadow: 0 0 1px #134313, 0px 0px 4px #00ff00;
+		color: #59cf71;
+		font-family: "VT323", monospace;
+		font-size: 20px;
+		padding: 10px;
+		width: 100%;
+		height: 200px;
+		border: none;
+		outline: none;
+		resize: none;
+		background: transparent;
+		overflow-y: scroll;
+	}
+	& #mid::placeholder {
+		color: #59cf71;
+		opacity: 1;
+	}
+	& #mid::-webkit-scrollbar {
+		width: 12px;
+	}
+	& #mid::-webkit-scrollbar-thumb {
+		background: #33ff33; /* Cor verde neon da sua interface */
+		border-radius: 10px;
+		border: 3px solid #004400; /* Borda para deixar a alça mais fina */
+	}
+	#mid::-webkit-scrollbar-thumb:hover {
+		background: #66ff66; /* Um pouco mais claro no hover */
+	}
+}
+.second {
+	margin-top: 120px;
+}
+.history {
+	display: flex;
+	flex-direction: column;
+	gap: 10px; /* Espaço entre os cards */
+	/* Aumentar a altura da área do histórico e habilitar scroll */
+	max-height: 250px;
+	overflow-y: auto;
+	/* Usar as propriedades de scrollbar Webkit e Firefox aqui também */
+}
+
+.email-card {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 10px;
+	/* Fundo escuro sutil para os cards */
+	background-color: rgba(0, 0, 0, 0.4);
+	border-radius: 8px;
+	border-left: 4px solid #33ff33; /* Destaque lateral verde */
+	font-family: "VT323", monospace;
+	color: #59cf71;
+	text-shadow: 0 0 1px #134313, 0px 0px 2px #00ff00;
+}
+
+.card-content {
+	flex-grow: 1;
+	text-align: left;
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis; /* Adiciona '...' ao final do texto longo */
+	font-size: 18px;
+	padding-right: 15px;
+}
+
+.card-actions {
+	display: flex;
+	gap: 10px;
+}
+
+.action-icon {
+	cursor: pointer;
+	color: #33ff33;
+	transition: color 0.2s, text-shadow 0.2s;
+	font-size: 18px;
+}
+
+.action-icon:hover {
+	color: #66ff66;
+	text-shadow: 0 0 5px #66ff66;
+}
+
+.action-icon.delete {
+	color: #d62828; /* Cor vermelha para o botão de apagar */
+}
+
+.action-icon.delete:hover {
+	color: #e63946;
+	text-shadow: 0 0 5px #e63946;
+}
 @media (max-width: 768px) {
 	.main {
 		width: 90vw;
 	}
 
 	.footer {
-		flex-direction: column; /* botões em coluna */
+		flex-direction: column;
 	}
 
 	.btn {
